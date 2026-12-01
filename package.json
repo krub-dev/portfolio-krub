@@ -16,20 +16,20 @@
     "optimize:images": "node scripts/optimize-images.mjs"
   },
   "dependencies": {
-    "@tresjs/core": "^5.9.1",
-    "pdfjs-dist": "^6.3.289",
-    "three": "^0.186.1",
-    "vue": "^3.5.43",
-    "vue-i18n": "^11.4.12",
-    "vue-router": "^5.3.1"
+    "@tresjs/core": "^5.12.0",
+    "pdfjs-dist": "^6.5.438",
+    "three": "^0.187.0",
+    "vue": "^3.5.46",
+    "vue-i18n": "^11.4.24",
+    "vue-router": "^5.5.3"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.13.0",
-    "@playwright/test": "^1.63.0",
-    "@vitejs/plugin-vue": "^6.0.9",
-    "@vue/test-utils": "^2.5.1",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.1",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "@vue/test-utils": "^2.6.0",
     "jsdom": "^30.1.1",
-    "vite": "^8.3.1",
-    "vitest": "^5.0.2"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   }
 }
